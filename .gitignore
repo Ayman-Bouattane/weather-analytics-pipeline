@@ -1,0 +1,7 @@
+target/
+dependency-reduced-pom.xml
+.idea/
+*.iml
+.vscode/
+__pycache__/
+.DS_Store
